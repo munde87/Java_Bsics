@@ -2,16 +2,7 @@
 determine whether the year is a leap year or not. */
 
 
-import java.util.Scanner;
-
-class LeapYear
-{
-public static void main(String[] args)
-{
-Scanner sc = new Scanner(System.in);
-
-System.out.print("Enter the year: ");
-int y = sc.nextInt();
+in
 
 if ( y%100==0){
   if(y%400==0)

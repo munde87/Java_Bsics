@@ -16,7 +16,7 @@ int n = sc.nextInt();
 if ( n%2==0)
 System.out.print(n + " is even number ");
 else
-System.out.print( n +" is odd number ");
+System.out.print(n +" is odd number ");
 
 }
 }
